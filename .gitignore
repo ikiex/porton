@@ -1,0 +1,25 @@
+# Python
+porton/venv/
+porton/__pycache__/
+porton/*.pyc
+porton/db.sqlite3
+porton/media/
+porton/staticfiles/
+porton/evidencias
+
+# Env
+porton/.env
+frontend/.env
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
